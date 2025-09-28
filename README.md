@@ -1,6 +1,12 @@
 # Asus Vivobook Flip TP501UQK Opencore Hackintosh 
 
-![Screen Shot](https://user-images.githubusercontent.com/39181234/130348561-5d96e473-640b-4456-8d2d-ac06dee89667.png)
+Updated images:
+
+<img width="256" height="384" alt="about_mac" src="https://github.com/user-attachments/assets/89f23e82-9372-4194-b2e7-78274401fff6" />
+<img width="512" height="1080" alt="fast_fetch" src="https://github.com/user-attachments/assets/746ef2e7-2bca-423a-b87a-f6f1caad2a79" />
+
+Old image :)
+<img width="1920" height="1080" alt="about_old" src="https://github.com/user-attachments/assets/7cab1c03-52d1-400d-a470-be1e371114d2" />
 
 | Specs | Details |
 |------------|-------------------------------|
