@@ -5,8 +5,8 @@
 | Specs | Details |
 |------------|-------------------------------|
 | Model| Asus Vivobook Flip TP501UQK |
-| OpenCore | 0.7.2 |
-| OS | macOS Big Sur 11.5.2 |
+| OpenCore | 1.0.5 |
+| OS | macOS Sequoia 15.7 |
 | CPU | Intel(R) Core(TM) i7 7500U |
 | RAM | 12 GB DDR4 2133MHz |
 | iGPU | Intel HD Graphics 620 |
@@ -68,6 +68,13 @@ __Fix HDMI audio__
 
 - Patch framebuffer: https://github.com/acidanthera/WhateverGreen/blob/master/Manual/FAQ.IntelHD.en.md
 - Add kext: `FakePCIID.kext` (Not Tested, works acc to [vacnex](https://github.com/vacnex/VX5-591G-OpenCore))
+
+
+__Fix Wifi and Bluetooth__
+- Airportitlwm is only available till Sonoma. It doesn't work on Sequoia anymore
+- Follow [this wonderful guide](https://github.com/randomappleboi/Native-Wifi-for-Hackintoshes-with-Intel-Wireless-cards-on-macOS-sequoia?tab=readme-ov-file) to get it working.
+- Note that after adding Device ID, might need to `clear nvram` and once you finish `root patching`, you might wanna add `#` before `Device ID` in `config.plist` (my config has it now).
+
 
 __Fix iServices__
 
@@ -165,4 +172,4 @@ https://www.tonymacx86.com/threads/fix-incorrect-time-in-windows-osx-dual-boot.1
 
 
 ## Credits
-Thanks to Vacnex, Acidanthera, RehabMan, dortania, alexandred, daliansky, dongcodebmt
+Thanks to Vacnex, Acidanthera, RehabMan, dortania, alexandred, daliansky, dongcodebmt, randomappleboi
